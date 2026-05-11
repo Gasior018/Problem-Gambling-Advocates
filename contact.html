@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact & Book a Call — Problem Gambling Advocates</title>
+  <meta name="description" content="Book a consultation, send us a message, or call us directly. Problem Gambling Advocates is here to help individuals, families, and partner organizations."/>
+  <link rel="icon" type="image/svg+xml" href="logo.svg"/>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="nav">
+      <a href="index.html" class="brand">
+        <img src="logo.svg" alt="" class="brand-mark"/>
+        <span class="brand-text">
+          Problem Gambling Advocates
+          <small>Support · Recovery · Partnership</small>
+        </span>
+      </a>
+      <button class="nav-toggle" aria-label="Open menu" onclick="document.getElementById('nav-links').classList.toggle('open')">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="#book" class="btn btn-primary">Book a Call</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <span class="hero-eyebrow">Contact</span>
+      <h1>Let's start a conversation.</h1>
+      <p class="hero-lede">
+        Whether you're seeking personal support or exploring a partnership, the easiest first
+        step is a short, no-pressure call. You can also reach us directly by phone or email.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <span class="section-eyebrow">Direct Contact</span>
+          <h2>Reach us directly</h2>
+
+          <p>
+            <span class="label">Phone</span>
+            <a href="tel:+13177035408" class="value">(317) 703-5408</a>
+          </p>
+
+          <p>
+            <span class="label">Email</span>
+            <a href="mailto:partnerships@problemgamblingadvocates.org" class="value">partnerships@problemgamblingadvocates.org</a>
+          </p>
+
+          <p>
+            <span class="label">Hours</span>
+            <span class="value">Monday – Friday, 9am – 5pm ET</span>
+          </p>
+
+          <div style="background: var(--blue-soft); border-radius: var(--radius); padding: 20px; margin-top: 28px;">
+            <strong style="display:block; margin-bottom: 6px;">In immediate crisis?</strong>
+            <p style="margin: 0; font-size: 0.95rem;">
+              Call the National Problem Gambling Helpline 24/7:
+              <a href="tel:1-800-522-4700"><strong>1-800-522-4700</strong></a>
+            </p>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <span class="section-eyebrow">Send a Message</span>
+          <h2 style="font-size: 1.5rem;">Tell us a little about you</h2>
+          <p style="color: var(--muted); font-size: 0.95rem;">We'll get back to you within one business day.</p>
+
+          <!--
+            FORM HANDLING:
+            This form posts to Formspree by default. To activate:
+              1. Create a free account at https://formspree.io
+              2. Replace "YOUR_FORM_ID" below with your actual form ID
+            Alternatives: Netlify Forms, Basin, Web3Forms — all work with static HTML.
+          -->
+          <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+            <div class="form-row">
+              <label for="name">Your name</label>
+              <input type="text" id="name" name="name" required />
+            </div>
+            <div class="form-row">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required />
+            </div>
+            <div class="form-row">
+              <label for="role">I'm reaching out as a…</label>
+              <select id="role" name="role">
+                <option>Individual seeking support</option>
+                <option>Family member / loved one</option>
+                <option>Council on Problem Gambling</option>
+                <option>Treatment provider</option>
+                <option>College / university</option>
+                <option>Corrections / reentry program</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label for="message">What can we help with?</label>
+              <textarea id="message" name="message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking section -->
+  <section id="book" class="section-alt">
+    <div class="container">
+      <span class="section-eyebrow">Book a Consultation</span>
+      <h2>Schedule a 20-minute call</h2>
+      <p class="section-intro">
+        Pick a time that works for you. No-pressure conversation to understand what you're
+        looking for and figure out if there's a fit.
+      </p>
+
+      <!--
+        CALENDLY EMBED:
+        Replace "your-calendly-username/intro" below with your actual Calendly link.
+        Don't have Calendly? Free alternatives: Cal.com, TidyCal, SavvyCal.
+      -->
+      <div style="background: #fff; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; min-height: 700px;">
+        <iframe
+          src="https://calendly.com/your-calendly-username/intro?hide_gdpr_banner=1"
+          width="100%"
+          height="700"
+          frameborder="0"
+          title="Schedule a consultation">
+        </iframe>
+      </div>
+
+      <p style="text-align: center; margin-top: 24px; color: var(--muted);">
+        Calendar not loading?
+        <a href="https://calendly.com/your-calendly-username/intro" target="_blank" rel="noopener">Open scheduler in a new window →</a>
+      </p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Problem Gambling Advocates</h4>
+          <p>Connecting people in recovery, families, councils, and providers to build stronger, more effective programs.</p>
+        </div>
+        <div>
+          <h4>Site</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+13177035408">(317) 703-5408</a></li>
+            <li><a href="mailto:partnerships@problemgamblingadvocates.org">partnerships@problemgamblingadvocates.org</a></li>
+            <li><a href="#book">Book a call</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> Problem Gambling Advocates. All rights reserved.</span>
+        <span>If you or someone you know needs help: National Problem Gambling Helpline 1-800-522-4700</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
